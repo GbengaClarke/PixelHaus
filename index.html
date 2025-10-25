@@ -1,0 +1,1143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=National+Park:wght@200..800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lacquer&display=swap"
+      rel="stylesheet"
+    />
+
+    <link href="./output.css" rel="stylesheet" />
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎨</text></svg>"
+    />
+    <!-- <link rel="stylesheet" href="./fa/font-awesome-4.7.0/css/font-awesome.cs" /> -->
+    <script
+      defer
+      src="https://kit.fontawesome.com/73115ddf4a.js"
+      crossorigin="anonymous"
+    ></script>
+    <title>PixelHaus</title>
+  </head>
+  <body class="font-nationalPark bg-backkground mx-auto max-w-[1200px]">
+    <header
+      id="navbar"
+      class="fixed z-99 container flex h-15 max-w-[1200px] items-center justify-between px-8 text-white"
+    >
+      <div class="js-link-trans text-xl font-semibold text-red-100">
+        Pixel<span class="font-Lacquer text-chocolate font-bold">Haus</span>
+      </div>
+
+      <div
+        class="hidden font-semibold md:flex md:items-center md:space-x-6 md:text-[1rem]"
+      >
+        <a
+          class="js-link-trans hover:text-chocolate empty-content anchor-underline cursor-pointer text-red-100 transition-all after:transition-all"
+          >Home</a
+        >
+        <a
+          class="js-link-trans hover:text-chocolate anchor-underline cursor-pointer text-red-100 transition-all after:transition-all"
+          >Services</a
+        >
+        <a
+          class="js-link-trans hover:text-chocolate anchor-underline cursor-pointer text-red-100 transition-all after:transition-all"
+          >About Us</a
+        >
+        <a
+          class="js-link-trans js-border scroll-ctnr hover:text-chocolate flex cursor-pointer items-center overflow-hidden rounded-3xl border-[1px] border-red-100 px-4 py-1 transition-all duration-200 ease-out hover:border-black hover:bg-black"
+          ><p
+            class="js-link-trans book-call-button text-red-100"
+            style="transition: all 0.3s ease"
+          >
+            Book a call
+          </p>
+
+          <i
+            class="fa fa-calendar calender-scroll ml-2"
+            style="font-size: 13px; transition: all 0.3s ease"
+          ></i>
+        </a>
+      </div>
+
+      <!-- hamburger menu -->
+
+      <input type="checkbox" id="toggle-menu" class="per hidden" />
+
+      <label
+        for="toggle-menu"
+        class="bar-container z-10 flex cursor-pointer flex-col items-center justify-center gap-1.5 p-2 md:hidden"
+      >
+        <div class="bar js-bar h-[3px] w-7 bg-red-100 transition-all"></div>
+        <div class="bar js-bar h-[3px] w-7 bg-red-100 transition-all"></div>
+        <div class="bar js-bar h-[3px] w-7 bg-red-100 transition-all"></div>
+      </label>
+
+      <div
+        class="ham bg-darkWine text-chocolate border-lightWine/40 fixed top-[-50rem] right-8 left-8 flex flex-col items-center justify-center gap-3 overflow-hidden rounded-2xl border-1 py-5 text-[1rem] transition-all md:hidden"
+      >
+        <a
+          class="hover:bg-darkWine hover:text-chocolate w-max font-bold transition-all duration-200 hover:rounded-sm hover:px-[12rem]"
+          >Home</a
+        >
+        <a
+          class="hover:bg-darkWine hover:text-chocolate w-max font-bold transition-all duration-200 hover:rounded-sm hover:px-[12rem]"
+          >Services</a
+        >
+        <a
+          class="hover:bg-darkWine hover:text-chocolate w-max font-bold transition-all duration-200 hover:rounded-sm hover:px-[12rem]"
+          >About Us</a
+        >
+        <a
+          class="scroll-ctnr flex w-max items-center overflow-hidden rounded-3xl border-2 px-5 py-1 font-bold transition-transform duration-200 hover:border-black hover:bg-black hover:text-white"
+        >
+          <p class="book-call-button" style="transition: all 0.3s ease">
+            Book a call
+          </p>
+          <i
+            class="fa fa-calendar calender-scroll ml-2"
+            style="font-size: 13px; transition: all 0.3s ease"
+          ></i
+        ></a>
+      </div>
+    </header>
+
+    <section>
+      <div class="relative h-[45rem] w-full md:h-[40rem]">
+        <img
+          class="h-full w-full object-cover"
+          src="./img/polygon-scatter-haikei.svg"
+          alt=""
+        />
+        <div
+          class="font-dmSans tp-1/2 absolute top-[18rem] left-1/2 flex w-[80%] -translate-x-1/2 -translate-y-1/2 transform flex-col items-center text-center font-bold text-white md:top-[15rem]"
+        >
+          <h1
+            class="text-4xl leading-10 text-red-100 sm:w-[25rem] md:w-[30rem]"
+          >
+            Stunning designs that
+            <span class="text-chocolate font-Lacquer font-bold">drive</span>
+            your success
+          </h1>
+          <p class="mt-5 text-red-300 sm:w-[20rem]">
+            We help businesses grow trust, customers, and brand value.
+          </p>
+
+          <div
+            class="mt-12 flex items-center justify-center hover:text-amber-950"
+          >
+            <!-- <button
+              class="flex cursor-pointer rounded-full border-1 border-red-950 bg-red-950 px-5 py-4 text-sm transition-colors duration-300 hover:bg-amber-700 active:bg-amber-900"
+            >
+              Book a free call
+
+              <div class="ml-2.5 h-5 w-5">
+                <img
+                  class="h-full w-full object-cover"
+                  src="./img/calendar_month_24dp_FFE2E2_FILL0_wght400_GRAD0_opsz24.svg"
+                />
+              </div>
+            </button> -->
+
+            <button
+              class="scroll-ctnr flex w-max cursor-pointer items-center justify-center overflow-hidden rounded-full border-1 border-red-950 bg-red-950 px-5 py-4 text-sm font-bold text-red-100 transition-all duration-200 hover:bg-amber-700 hover:text-white active:bg-amber-800"
+            >
+              <p class="book-call-button" style="transition: all 0.3s ease">
+                Book a free call
+              </p>
+              <i
+                class="fa fa-calendar calender-scroll ml-2"
+                style="font-size: 16px; transition: all 0.3s ease"
+              ></i>
+            </button>
+          </div>
+        </div>
+
+        <!--  the carousel  -->
+        <div
+          class="absolute bottom-4 left-1/2 w-full -translate-x-1/2 overflow-hidden bg-transparent"
+        >
+          <div
+            id="carousel"
+            class="carousel animate-slide flex w-max space-x-5 opacity-90 will-change-transform"
+          >
+            <img
+              src="./img/carousel/abstract-design-with-colorful-patterns-nature-leaf-generated-by-ai.webp"
+              class="pointer-events-none h-60 w-50 overflow-hidden rounded-xl object-cover"
+              alt="logo"
+            />
+
+            <img
+              src="./img/carousel/illustrated-watercolor-city.webp"
+              class="pointer-events-none h-60 w-50 overflow-hidden rounded-xl object-cover"
+              alt="logo"
+            />
+
+            <img
+              src="./img/carousel/woman-drinking-coffee-using-ai-software-turning-text-prompt-into-photos.webp"
+              class="pointer-events-none h-60 w-50 overflow-hidden rounded-xl object-cover"
+              alt="logo"
+            />
+            <img
+              src="./img/carousel/logo-be-creative-inspiration-design-concept.webp"
+              class="pointer-events-none h-60 w-50 overflow-hidden rounded-xl object-cover"
+              alt="logo"
+            />
+            <img
+              src="./img/carousel/psychedelic-portrait-collage.webp"
+              class="pointer-events-none h-60 w-50 overflow-hidden rounded-xl object-cover"
+              alt="logo"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="mx-auto w-[95%]">
+      <div class="mt-5 flex w-full flex-col items-center">
+        <h2 class="font-semibold">Trusted by brands all around the world</h2>
+        <div class="flex items-center gap-1 opacity-60 md:gap-9">
+          <img
+            class="pointer-events-none mt-2 h-12 w-23 object-cover"
+            src="img/logos/nextiva.png"
+            alt="brands"
+          />
+          <img
+            class="pointer-events-none mt-2 h-12 w-23 object-cover"
+            src="img/logos/pango.png"
+            alt="brands"
+          />
+          <img
+            class="pointer-events-none mt-2 h-12 w-23 object-cover"
+            src="img/logos/dribble.png"
+            alt="brands"
+          />
+          <img
+            class="pointer-events-none mt-2 h-12 w-23 object-cover"
+            src="img/logos/aura.png"
+            alt="brands"
+          />
+          <img
+            class="pointer-events-none mt-2 hidden h-12 w-23 object-cover sm:block"
+            src="img/logos/warners.png"
+            alt="brands"
+          />
+        </div>
+      </div>
+
+      <div class="mt-12 flex w-full justify-center">
+        <h1 class="font-dmSans w-80 text-center text-4xl font-bold">
+          Designs tailored to
+          <span class="font-Lacquer text-chocolate"> meet</span>
+          your goals
+        </h1>
+      </div>
+
+      <!-- tri-grid -->
+      <div class="mx-auto mt-10">
+        <div class="grid grid-cols-1 gap-4 md:grid-cols-3">
+          <div
+            class="relative flex h-[30rem] items-center justify-center overflow-hidden rounded-lg bg-stone-800 p-4 md:h-[25rem]"
+          >
+            <img
+              class="h-full w-full object-cover"
+              src="img/psychedelic-hand-collage.webp"
+              alt=""
+            />
+
+            <div
+              class="absolute top-0 left-0 mt-4 ml-4 h-20 w-20 rounded-lg bg-black/5 p-4 backdrop-blur md:h-15 md:w-15"
+            >
+              <img
+                class="h-full w-full object-cover"
+                src="img/logos/person_check_50dp_EDEDE9_FILL0_wght500_GRAD0_opsz48.svg"
+                alt=""
+              />
+            </div>
+
+            <div class="absolute bottom-5 space-y-2 px-4">
+              <h3 class="text-backkground font-semibold">
+                Top Senior Creatives
+              </h3>
+              <p class="text-backkground text-xs">
+                Great design goes beyond visuals. Every element tells a story,
+                connecting people through meaning and emotion.
+              </p>
+            </div>
+          </div>
+          <div
+            class="relative flex h-[30rem] items-center justify-center overflow-hidden rounded-lg bg-stone-800 p-4 md:h-[25rem]"
+          >
+            <img
+              class="h-full w-full object-cover"
+              src="img/hawaii-illustration-retro-comic-style.webp"
+              alt=""
+            />
+
+            <div
+              class="absolute top-0 left-0 mt-4 ml-4 h-20 w-20 rounded-lg bg-black/5 p-4 backdrop-blur md:h-15 md:w-15"
+            >
+              <img
+                class="h-full w-full object-cover"
+                src="img/logos/acute_50dp_EDEDE9_FILL0_wght500_GRAD0_opsz48.svg"
+                alt=""
+              />
+            </div>
+
+            <div
+              class="absolute right-0 bottom-0 left-0 space-y-2 px-4 pb-5 backdrop-blur-xs"
+            >
+              <h3 class="text-backkground font-semibold">Get Results Fast</h3>
+              <p class="text-backkground text-xs">
+                Our process combines precision and strategy, seemlessly
+                transforming your vision into real impact faster than you
+                expect.
+              </p>
+            </div>
+          </div>
+          <div
+            class="relative flex h-[30rem] items-center justify-center overflow-hidden rounded-lg bg-stone-800 p-4 md:h-[25rem]"
+          >
+            <img
+              class="h-full w-full object-cover"
+              src="img/hand-grabbing-rose.webp"
+              alt=""
+            />
+
+            <div
+              class="absolute top-0 left-0 mt-4 ml-4 h-20 w-20 rounded-lg bg-black/5 p-4 backdrop-blur md:h-15 md:w-15"
+            >
+              <img
+                class="h-full w-full object-cover"
+                src="img/logos/article_shortcut_50dp_EDEDE9_FILL0_wght500_GRAD0_opsz48.svg"
+                alt="profile pic"
+              />
+            </div>
+
+            <div class="absolute bottom-5 space-y-2 px-4">
+              <h3 class="text-backkground font-semibold">
+                Tailored to Your Needs
+              </h3>
+              <p class="text-backkground text-xs">
+                Whether it’s a one-time project or ongoing support, we provide
+                reliable service and results that deliver real value.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- lets make magic together -->
+      <div
+        class="mx-auto mt-9 max-w-[45rem] rounded-md border-1 border-gray-400 px-4 py-3 md:flex"
+      >
+        <div class="flex">
+          <div class="h-15 w-20 overflow-hidden rounded-b-full">
+            <img
+              class="h-full w-full object-cover"
+              src="./img/portrait-person-with-nature-elements.webp"
+              alt="profile pic"
+              loading="lazy"
+            />
+          </div>
+          <div class="ml-4 flex-1">
+            <h1 class="font-dmSans font-semibold">
+              Let's create magic together
+            </h1>
+            <p class="max-w-[25rem] text-sm text-gray-600">
+              Top-notch quality, clear communication, and reliability keep our
+              clients coming back for years.
+            </p>
+          </div>
+        </div>
+
+        <div class="md:ml-auto">
+          <!-- <button
+            class="mt-3 ml-auto flex cursor-pointer items-center rounded-full border-1 bg-red-950 px-3 py-2 text-xs text-red-100 transition-colors duration-300 hover:bg-gray-600 active:bg-gray-900"
+          >
+            Book a free call
+
+            <div class="ml-1 h-3 w-3">
+              <img
+                class="h-full w-full object-cover"
+                src="./img/calendar_month_24dp_FFE2E2_FILL0_wght400_GRAD0_opsz24.svg"
+              />
+            </div>
+          </button> -->
+
+          <button
+            class="scroll-ctnr text-backkground mt-3 ml-auto flex w-max cursor-pointer items-center justify-center overflow-hidden rounded-full border-1 bg-red-950 px-3 py-2 text-xs font-bold transition-all duration-200 hover:bg-gray-600 hover:text-white active:bg-gray-900"
+          >
+            <p class="book-call-button" style="transition: all 0.3s ease">
+              Book a free call
+            </p>
+            <i
+              class="fa fa-calendar calender-scroll ml-2"
+              style="font-size: 13px; transition: all 0.3s ease"
+            ></i>
+          </button>
+        </div>
+      </div>
+
+      <div
+        class="mt-15 overflow-hidden rounded-lg bg-gray-400 p-4 pb-0 md:flex md:h-[15rem]"
+      >
+        <div
+          class="space-y-3 md:flex md:flex-col md:items-center md:justify-center"
+        >
+          <h1 class="font-dmSans text-center text-3xl font-bold">
+            "We couldn't be more pleased with the exceptional service provided
+            by whole <span class="">PixelHaus</span> team"
+          </h1>
+
+          <p
+            class="text-darkWine/70 flex items-center justify-end text-right text-sm font-semibold"
+          >
+            - Quillan Aloko
+            <span
+              class="ml-1 rounded-md bg-gray-800 px-1 py-1 text-[.5rem] text-gray-200"
+              >CEO</span
+            >
+          </p>
+        </div>
+
+        <div class="w-full overflow-hidden lg:mt-[-3rem]">
+          <img
+            class="w-full object-cover"
+            src="./img/11434194.png"
+            alt="CEO"
+            loading="lazy"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- grow big section -->
+    <section class="mx-auto mt-17 w-[95%]">
+      <h1 class="font-dmSans text-center text-6xl font-bold tracking-wide">
+        Grow <span class="font-Lacquer text-chocolate">big</span>
+      </h1>
+      <div class="mt-6">
+        <div
+          class="pointer-events-none grid grid-cols-1 gap-6 text-sm sm:grid-cols-2 md:grid-cols-3"
+        >
+          <div
+            class="relative flex h-[30rem] items-center justify-center overflow-hidden rounded-lg bg-stone-200 md:h-[25rem]"
+          >
+            <div
+              class="absolute inset-x-0 top-0 h-40 bg-[linear-gradient(to_bottom,_black_10%,_transparent_100%)]"
+            ></div>
+            <img
+              class="h-full w-full object-cover"
+              src="img/black-white-view-person-playing-electric-guitar.webp"
+              alt="image"
+              loading="lazy"
+            />
+
+            <div
+              class="absolute top-0 left-0 mt-3 ml-5 flex h-14 w-25 items-center overflow-hidden"
+            >
+              <img
+                class="h-full w-full object-cover"
+                src="img/logos/sonchive.png"
+                alt="logo"
+              />
+            </div>
+
+            <div class="absolute bottom-5 ml-1 space-y-4 px-4">
+              <h3 class="text-backkground font-semibold">
+                Creative studio producing captivating digital art, music, and
+                illustrations that inspire imagination.
+              </h3>
+              <div class="text-backkground space-y-2 space-x-1 text-[.5rem]">
+                <button
+                  class="rounded-full border-1 border-gray-300 bg-white/15 px-2 py-1 uppercase"
+                >
+                  Digital art
+                </button>
+                <button
+                  class="rounded-full border-1 border-gray-300 bg-white/15 px-2 py-1 uppercase"
+                >
+                  Music
+                </button>
+                <button
+                  class="rounded-full border-1 border-gray-300 bg-white/15 px-2 py-1 uppercase"
+                >
+                  Illustration
+                </button>
+              </div>
+            </div>
+          </div>
+          <div
+            class="relative flex h-[30rem] items-center justify-center overflow-hidden rounded-lg bg-stone-500 md:h-[25rem]"
+          >
+            <img
+              class="h-full w-full object-cover"
+              src="img/view-3d-laptop-device-with-screen-keyboard.webp"
+              alt="image"
+              loading="lazy"
+            />
+          </div>
+          <div
+            class="relative flex h-[30rem] items-center justify-center overflow-hidden rounded-lg bg-stone-200 md:h-[25rem]"
+          >
+            <div
+              class="bg-gradient-to-bxx from-black/100xx to-transparentxx absolute inset-x-0 top-0 h-40 bg-[linear-gradient(to_bottom,_black_10%,_transparent_100%)]"
+            ></div>
+            <img
+              class="h-full w-full object-cover"
+              src="img/venetian-mask-with-long-nose-black-fabric-4.webp"
+              alt="image"
+              loading="lazy"
+            />
+
+            <div
+              class="absolute top-0 left-0 mt-3 ml-5 flex h-14 w-25 items-center overflow-hidden"
+            >
+              <img
+                class="h-full w-full object-cover"
+                src="img/logos/zico.png"
+                alt=""
+              />
+            </div>
+
+            <div class="absolute bottom-5 ml-1 space-y-4 px-4">
+              <h3 class="text-backkground font-semibold">
+                Creative visual arts company crafting vibrant, impactful designs
+                that inspire emotion and connection.
+              </h3>
+              <div class="text-backkground space-y-2 space-x-1 text-[.5rem]">
+                <button
+                  class="rounded-full border-1 border-gray-300 bg-white/15 px-2 py-1 uppercase"
+                >
+                  Visual art
+                </button>
+                <button
+                  class="rounded-full border-1 border-gray-300 bg-white/15 px-2 py-1 uppercase"
+                >
+                  Painting
+                </button>
+                <button
+                  class="rounded-full border-1 border-gray-300 bg-white/15 px-2 py-1 uppercase"
+                >
+                  Graphic art
+                </button>
+              </div>
+            </div>
+          </div>
+          <div
+            class="relative flex h-[30rem] items-center justify-center overflow-hidden rounded-lg bg-stone-500 md:h-[25rem]"
+          >
+            <img
+              class="h-full w-full object-cover"
+              src="img/3d-render-abstract-background-with-network-communications-design.webp"
+              alt=""
+            />
+          </div>
+          <div
+            class="relative flex h-[30rem] items-center justify-center overflow-hidden rounded-lg bg-stone-200 md:h-[25rem]"
+          >
+            <div
+              class="bg-gradient-to-bxx from-black/100xx to-transparentxx absolute inset-x-0 top-0 h-40 bg-[linear-gradient(to_bottom,_black_10%,_transparent_100%)]"
+            ></div>
+            <img
+              class="h-full w-full object-cover"
+              src="img/security-guard-workspace.webp"
+              alt="image"
+              loading="lazy"
+            />
+
+            <div
+              class="absolute top-0 left-0 mt-3 ml-5 flex h-14 w-25 items-center overflow-hidden"
+            >
+              <img
+                class="h-full w-full object-cover"
+                src="img/logos/seqritim.png"
+                alt=""
+              />
+            </div>
+
+            <div class="absolute bottom-5 ml-1 space-y-4 px-4">
+              <h3 class="text-backkground font-semibold">
+                Cybersecurity specialist securing networks, preventing breaches,
+                and ensuring digital trust globally.
+              </h3>
+              <div class="text-backkground space-y-2 space-x-2 text-[.5rem]">
+                <button
+                  class="rounded-full border-1 border-gray-300 bg-white/15 px-2 py-1 uppercase"
+                >
+                  cyber security
+                </button>
+                <button
+                  class="rounded-full border-1 border-gray-300 bg-white/15 px-2 py-1 uppercase"
+                >
+                  risk assessment
+                </button>
+                <button
+                  class="rounded-full border-1 border-gray-300 bg-white/15 px-2 py-1 uppercase"
+                >
+                  Forensics
+                </button>
+              </div>
+            </div>
+          </div>
+          <div
+            class="relative flex h-[30rem] items-center justify-center overflow-hidden rounded-lg bg-stone-500 md:h-[25rem]"
+          >
+            <img
+              class="h-full w-full object-cover"
+              src="img/cyber-security-concept-digital-art.webp"
+              alt="image"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+      <div class="mt-12 flex items-center justify-center hover:text-amber-950">
+        <!-- <button
+          class="flex cursor-pointer rounded-full bg-red-950 px-5 py-4 text-sm text-red-100 transition-colors duration-300 hover:bg-amber-700 active:bg-amber-900"
+        >
+          Book a free call
+
+          <div class="ml-2.5 h-5 w-5">
+            <img
+              class="h-full w-full object-cover"
+              src="./img/calendar_month_24dp_FFE2E2_FILL0_wght400_GRAD0_opsz24.svg"
+            />
+          </div>
+        </button> -->
+
+        <button
+          class="scroll-ctnr flex w-max cursor-pointer items-center justify-center overflow-hidden rounded-full border-1 bg-red-950 px-5 py-4 text-sm font-bold text-red-100 transition-all duration-200 hover:bg-amber-700 hover:text-white active:bg-amber-900"
+        >
+          <p class="book-call-button" style="transition: all 0.3s ease">
+            Book a free call
+          </p>
+          <i
+            class="fa fa-calendar calender-scroll ml-2"
+            style="font-size: 16px; transition: all 0.3s ease"
+          ></i>
+        </button>
+      </div>
+
+      <!-- check it out -->
+      <div class="lanscape shii"></div>
+    </section>
+
+    <!-- built to meet all your needs section  -->
+    <section
+      class="text-backkground mt-17 h-max bg-gradient-to-b from-[#540b0e] to-[rgb(129,18,22)] py-15"
+    >
+      <div class="mx-auto w-[95%]">
+        <h1
+          class="font-dmSans text-center text-5xl font-bold tracking-wide md:text-5xl"
+        >
+          Built to meet
+          <span class="font-Lacquer text-chocolate">all</span> your needs
+        </h1>
+
+        <div
+          class="mt-10 flex flex-col justify-center gap-8 text-black md:h-[22rem] md:flex-row xl:h-[21rem]"
+        >
+          <div
+            class="border-darkWine relative flex max-h-0 min-h-[22rem] w-full flex-col overflow-hidden rounded-2xl md:flex-1/6"
+          >
+            <div
+              class="absolute inset-x-0 top-0 bottom-0 h-full bg-[linear-gradient(to_bottom_right,_rgba(90,11,13,0.9)_50%,_rgba(0,0,0,0.7)_100%)] from-black backdrop-blur-[1px]"
+            ></div>
+            <img
+              class="h-full w-full object-cover"
+              src="img/red-sports-tuned-car-rear-view-wheel-close-up-fashion-car-day-road.webp"
+              alt="bg-image"
+              loading="lazy"
+            />
+            <div
+              class="absolute inset-0 flex flex-col justify-center space-y-5 p-7 text-gray-200"
+            >
+              <div class="flex items-center justify-between">
+                <h1 class="font-dmSans font-bold">Enterprise</h1>
+                <p
+                  class="rounded-full border-1 border-gray-300 bg-white/20 px-2 py-1 text-[7px] uppercase"
+                >
+                  CUSTOM QUOTE
+                </p>
+              </div>
+              <div class="max-w-[30rem] text-xs leading-5">
+                Our design enterprise blends creativity, technology, and
+                strategy to craft impactful digital experiences that inspire
+                audiences, elevate brands, and transform ideas into lasting
+                impressions.
+              </div>
+
+              <div class="space-y-[.7rem]">
+                <div class="flex items-center gap-2 text-xs">
+                  <div class="h-5 w-5 overflow-hidden rounded-full">
+                    <img
+                      class="h-full w-full object-cover"
+                      src="./img/logos/family_group_24dp_F1AC45_FILL0_wght400_GRAD0_opsz24.svg"
+                      alt="icon"
+                    />
+                  </div>
+                  <div>
+                    Dedicated team
+                    <span class="text-gray-300 opacity-[70%]"
+                      >— Curated to your needs</span
+                    >
+                  </div>
+                </div>
+                <div class="flex items-center gap-2 text-xs">
+                  <div class="h-5 w-5 overflow-hidden rounded-full">
+                    <img
+                      class="h-full w-full object-cover"
+                      src="./img/logos/event_available_24dp_F1AC45_FILL0_wght400_GRAD0_opsz24.svg"
+                      alt="icon"
+                    />
+                  </div>
+                  <div>
+                    Quick onboarding
+                    <span class="text-gray-300 opacity-[70%]"
+                      >— Hassle free</span
+                    >
+                  </div>
+                </div>
+                <div class="flex items-center gap-2 text-xs">
+                  <div class="h-5 w-5 overflow-hidden rounded-full">
+                    <img
+                      class="h-full w-full object-cover"
+                      src="./img/logos/concierge_24dp_F1AC45_FILL0_wght400_GRAD0_opsz24.svg"
+                      alt="icon"
+                    />
+                  </div>
+                  <div>
+                    Deliverables
+                    <span class="text-gray-300 opacity-[70%]"
+                      >— Fast & often</span
+                    >
+                  </div>
+                </div>
+                <div class="flex items-center gap-2 text-xs">
+                  <div class="h-5 w-5 overflow-hidden rounded-full">
+                    <img
+                      class="h-full w-full object-cover"
+                      src="./img/logos/cycle_24dp_F1AC45_FILL0_wght400_GRAD0_opsz24.svg"
+                      alt="icon"
+                    />
+                  </div>
+                  <div>
+                    Easy workflow
+                    <span class="text-gray-300 opacity-[70%]"
+                      >— Flexible process</span
+                    >
+                  </div>
+                </div>
+              </div>
+
+              <div class="">
+                <button
+                  class="flex w-full cursor-pointer items-center justify-center rounded-full bg-[#921519] px-3 py-2 text-sm font-semibold transition-colors duration-300 hover:bg-amber-600 active:bg-amber-900"
+                >
+                  Book a free call
+
+                  <div class="ml-2.5 h-5 w-5">
+                    <img
+                      class="h-full w-full object-cover"
+                      src="./img/calendar_month_24dp_FFE2E2_FILL0_wght400_GRAD0_opsz24.svg"
+                    />
+                  </div>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- member -->
+          <div
+            class="flex min-h-[22rem] w-full flex-col justify-center space-y-5 rounded-2xl bg-gray-100 p-7 md:h-full md:flex-1"
+          >
+            <div class="flex items-center justify-between">
+              <h1 class="font-dmSans font-bold">Member</h1>
+              <p
+                class="rounded-full border-1 border-gray-300 bg-gray-400/20 px-2 py-1 text-[8px] text-gray-700 uppercase"
+              >
+                $4999 / MO
+              </p>
+            </div>
+            <div class="max-w-[30rem] text-xs leading-5 text-gray-700">
+              Experience the power of membership with our Great Members Plan -
+              offering unmatched value, creative rewards, and lasting
+              partnerships that grow with your vision and success.
+            </div>
+
+            <div class="space-y-[.6rem]">
+              <div class="flex items-center gap-2 text-xs">
+                <div class="h-5 w-5 overflow-hidden rounded-full">
+                  <img
+                    class="h-full w-full object-cover"
+                    src="./img/logos/finance_mode_24dp_F1AC45_FILL0_wght400_GRAD0_opsz24.svg"
+                    alt="icon"
+                  />
+                </div>
+                <div class="font-semibold">Top-notch quality</div>
+              </div>
+              <div class="flex items-center gap-2 text-xs">
+                <div class="h-5 w-5 overflow-hidden rounded-full">
+                  <img
+                    class="h-full w-full object-cover"
+                    src="./img/logos/military_tech_24dp_F1AC45_FILL0_wght400_GRAD0_opsz24.svg"
+                    alt="icon"
+                  />
+                </div>
+                <div class="font-semibold">1x Senior Designer</div>
+              </div>
+              <div class="flex items-center gap-2 text-xs">
+                <div class="h-5 w-5 overflow-hidden rounded-full">
+                  <img
+                    class="h-full w-full object-cover"
+                    src="./img/logos/list_alt_check_24dp_F1AC45_FILL0_wght400_GRAD0_opsz24.svg"
+                    alt="icon"
+                  />
+                </div>
+                <div class="font-semibold">Unlimited requests</div>
+              </div>
+              <div class="flex items-center gap-2 text-xs">
+                <div class="h-5 w-5 overflow-hidden rounded-full">
+                  <img
+                    class="h-full w-full object-cover"
+                    src="./img/logos/business_messages_24dp_F1AC45_FILL0_wght400_GRAD0_opsz24.svg"
+                    alt="icon"
+                  />
+                </div>
+                <div class="font-semibold">Stack communication</div>
+              </div>
+            </div>
+
+            <div>
+              <button
+                class="flex w-full cursor-pointer items-center justify-center rounded-full bg-[#000000] px-3 py-2 text-sm font-semibold text-white transition-colors duration-300 hover:bg-black/85 active:bg-amber-900"
+              >
+                Book a free call
+
+                <div class="ml-2.5 h-5 w-5">
+                  <img
+                    class="h-full w-full object-cover"
+                    src="./img/calendar_month_24dp_FFE2E2_FILL0_wght400_GRAD0_opsz24.svg"
+                  />
+                </div>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- faq -->
+
+    <section
+      id="faq"
+      class="mx-auto mt-17 flex w-[95%] flex-col gap-8 md:flex-row"
+    >
+      <div class="flex flex-col md:w-2/5 md:items-start">
+        <h2 class="font-dmSans mb-5 text-center text-4xl font-bold">
+          Frequently Asked
+          <span class="font-Lacquer text-chocolate">Questions</span>
+        </h2>
+        <h4 class="mx-auto max-w-[20rem] text-center text-sm text-gray-600">
+          We are here to help with your enquiries and make the process as smooth
+          as possible
+        </h4>
+      </div>
+
+      <div class="mx-auto space-y-4 sm:max-w-[35rem] md:flex-1/6">
+        <div
+          class="faq-item overflow-hidden rounded-xl border border-gray-400 transition-all duration-500"
+        >
+          <button
+            class="faq-question flex w-full cursor-pointer items-center justify-between p-3 text-left font-semibold focus:outline-none"
+          >
+            <span>What services do we offer?</span>
+            <i class="fa fa-chevron-down transition-transform duration-300"></i>
+          </button>
+          <div
+            class="faq-answer max-h-0 overflow-hidden px-4 text-gray-700 transition-all duration-500 ease-in-out"
+          >
+            <p class="pb-4">
+              We provide end-to-end creative design, branding, digital art, and
+              custom web solutions tailored to your goals.
+            </p>
+          </div>
+        </div>
+        <div
+          class="faq-item overflow-hidden rounded-xl border border-gray-400 transition-all duration-500"
+        >
+          <button
+            class="faq-question flex w-full cursor-pointer items-center justify-between p-3 text-left font-semibold focus:outline-none"
+          >
+            <span>How does our membership plan work?</span>
+            <i class="fa fa-chevron-down transition-transform duration-300"></i>
+          </button>
+          <div
+            class="faq-answer max-h-0 overflow-hidden px-4 text-gray-700 transition-all duration-500 ease-in-out"
+          >
+            <p class="pb-4">
+              Our membership plan provides ongoing creative support at an
+              affordable rate. Members enjoy priority access, exclusive deals,
+              and dedicated design hours each month — giving your brand
+              consistent, professional design care.
+            </p>
+          </div>
+        </div>
+        <div
+          class="faq-item overflow-hidden rounded-xl border border-gray-400 transition-all duration-500"
+        >
+          <button
+            class="faq-question flex w-full cursor-pointer items-center justify-between p-3 text-left font-semibold focus:outline-none"
+          >
+            <span>Can clients request custom projects?</span>
+            <i class="fa fa-chevron-down transition-transform duration-300"></i>
+          </button>
+          <div
+            class="faq-answer max-h-0 overflow-hidden px-4 text-gray-700 transition-all duration-500 ease-in-out"
+          >
+            <p class="pb-4">
+              Absolutely. Every project we take on is tailored to your goals,
+              style, and audience. We believe in creating work that’s unique to
+              every client we collaborate with.
+            </p>
+          </div>
+        </div>
+        <div
+          class="faq-item overflow-hidden rounded-xl border border-gray-400 transition-all duration-500"
+        >
+          <button
+            class="faq-question flex w-full cursor-pointer items-center justify-between p-3 text-left font-semibold focus:outline-none"
+          >
+            <span>How long do we take to complete a project?</span>
+            <i class="fa fa-chevron-down transition-transform duration-300"></i>
+          </button>
+          <div
+            class="faq-answer max-h-0 overflow-hidden px-4 text-gray-700 transition-all duration-500 ease-in-out"
+          >
+            <p class="pb-4">
+              Project timelines vary depending on the scope, but most designs
+              are completed within 3–10 business days. We also offer express
+              delivery options for urgent projects.
+            </p>
+          </div>
+        </div>
+        <div
+          class="faq-item overflow-hidden rounded-xl border border-gray-400 transition-all duration-500"
+        >
+          <button
+            class="faq-question flex w-full cursor-pointer items-center justify-between p-3 text-left font-semibold focus:outline-none"
+          >
+            <span>Do we work with international clients?</span>
+            <i class="fa fa-chevron-down transition-transform duration-300"></i>
+          </button>
+          <div
+            class="faq-answer max-h-0 overflow-hidden px-4 text-gray-700 transition-all duration-500 ease-in-out"
+          >
+            <p class="pb-4">
+              Yes, we do! We collaborate with clients around the world using
+              efficient online communication and secure file sharing, making the
+              process smooth no matter where you are.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- black banner -->
+    <section class="mx-auto w-[95%]">
+      <div
+        class="text-backkground mt-15 space-y-7 overflow-hidden rounded-lg bg-gradient-to-br from-black/90 to-gray-800 p-7 sm:flex sm:max-h-[23rem] sm:items-center sm:space-y-0 sm:space-x-2 lg:p-[3rem]"
+      >
+        <div
+          class="sm:items-centerx space-y-[1.5rem] md:flex md:flex-col md:items-center"
+        >
+          <h1 class="font-dmSans text-3xl font-bold">
+            Let's make your
+            <span class="font-Lacquer text-chocolate">brand</span> recognizable
+          </h1>
+          <div class="space-y-2">
+            <div class="flex items-center gap-2 text-xs">
+              <div
+                class="h-5x w-5x overflow-hiddenx flex items-center justify-center rounded-full"
+              >
+                <i class="fa-solid fa-trophy text-chocolate text-[1rem]"></i>
+              </div>
+              <div class="font-semibold">Premium Designs</div>
+            </div>
+            <p class="text-xs text-gray-400">
+              We craft visually stunning, high-quality creations that embody
+              elegance, innovation, and lasting impact across every brand
+              experience.
+            </p>
+          </div>
+          <div class="space-y-2">
+            <div class="flex items-center gap-2 text-xs">
+              <div class="flex items-center justify-center rounded-full">
+                <i class="fa-solid fa-brain text-chocolate text-[1rem]"></i>
+              </div>
+              <div class="font-semibold">Deep Expertise</div>
+            </div>
+            <p class="text-xs text-gray-400">
+              Our deep expertise blends creativity, strategy, and precision to
+              craft impactful designs that elevate your brand’s presence.
+            </p>
+          </div>
+        </div>
+
+        <div class="h-full w-full overflow-hidden rounded-md sm:w-4/6">
+          <img
+            class="ml-auto h-full max-h-[20rem] w-full max-w-[30rem] rounded-md object-cover"
+            src="./img/hand-planning-blank-paper-1.webp"
+            alt="image"
+            loading="lazy"
+          />
+        </div>
+      </div>
+
+      <div class="mt-7 flex w-full flex-col items-center opacity-60">
+        <div class="flex items-center gap-1 md:gap-9">
+          <img
+            class="pointer-events-none mt-2 h-12 w-23 object-cover"
+            src="img/logos/nextiva.png"
+            alt="brands"
+            loading="lazy"
+          />
+          <img
+            class="pointer-events-none mt-2 h-12 w-23 object-cover"
+            src="img/logos/pango.png"
+            alt="brands"
+            loading="lazy"
+          />
+          <img
+            class="pointer-events-none mt-2 h-12 w-23 object-cover"
+            src="img/logos/dribble.png"
+            alt="brands"
+            loading="lazy"
+          />
+          <img
+            class="pointer-events-none mt-2 h-12 w-23 object-cover"
+            src="img/logos/aura.png"
+            alt="brands"
+            loading="lazy"
+          />
+          <img
+            class="pointer-events-none mt-2 hidden h-12 w-23 object-cover sm:block"
+            src="img/logos/warners.png"
+            alt="brands"
+            loading="lazy"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- footer -->
+    <footer
+      class="mt-10 rounded-t-3xl border-t border-gray-800 bg-[linear-gradient(to_top_right,_#1a1a1a,_#2a0a0a)] px-6 py-12 text-red-100 backdrop-blur-sm md:px-12"
+    >
+      <div
+        class="mx-auto flex max-w-[1200px] flex-col gap-10 md:flex-row md:items-start md:justify-between"
+      >
+        <!-- Logo & About -->
+        <div class="space-y-4 md:w-1/3">
+          <h1 class="text-2xl font-semibold text-red-100">
+            Pixel<span class="font-Lacquer text-chocolate font-bold">Haus</span>
+          </h1>
+          <p class="max-w-sm text-sm leading-relaxed text-red-200/80">
+            We blend design and technology to craft unforgettable brand
+            experiences. PixelHaus transforms ideas into visuals that inspire
+            action and emotion.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="space-y-3 md:w-1/3">
+          <h3
+            class="text-chocolate text-sm font-semibold tracking-wide uppercase"
+          >
+            Quick Links
+          </h3>
+          <ul class="space-y-2 text-sm">
+            <li>
+              <a class="hover:text-chocolate cursor-pointer transition-colors"
+                >Home</a
+              >
+            </li>
+            <li>
+              <a class="hover:text-chocolate cursor-pointer transition-colors"
+                >Services</a
+              >
+            </li>
+            <li>
+              <a class="hover:text-chocolate cursor-pointer transition-colors"
+                >About Us</a
+              >
+            </li>
+            <li>
+              <a class="hover:text-chocolate cursor-pointer transition-colors"
+                >Book a Call</a
+              >
+            </li>
+          </ul>
+        </div>
+
+        <!-- Social Media -->
+        <div class="space-y-3 md:w-1/3">
+          <h3
+            class="text-chocolate text-sm font-semibold tracking-wide uppercase"
+          >
+            Connect
+          </h3>
+          <div class="flex items-center space-x-5">
+            <a
+              class="hover:text-chocolate cursor-pointer text-xl transition-colors"
+              ><i class="fa fa-instagram"></i
+            ></a>
+            <a
+              class="hover:text-chocolate cursor-pointer text-xl transition-colors"
+              ><i class="fa fa-twitter"></i
+            ></a>
+            <a
+              class="hover:text-chocolate cursor-pointer text-xl transition-colors"
+              ><i class="fa fa-behance"></i
+            ></a>
+            <a
+              class="hover:text-chocolate cursor-pointer text-xl transition-colors"
+              ><i class="fa fa-dribbble"></i
+            ></a>
+          </div>
+          <p class="mt-4 text-xs text-red-200/70">
+            hello@pixelhaus.com <br />
+            Los Angeles, CA
+          </p>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div
+        class="mt-10 border-t border-gray-700 pt-5 text-center text-xs text-red-300/70"
+      >
+        © <span id="year"></span> PixelHaus. All Rights Reserved.
+      </div>
+    </footer>
+    <script type="module" src="./scripts/index.js"></script>
+  </body>
+</html>

@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+@theme {
+  --breakpoint-*: initial;
+
+  --breakpoint-sm: 480px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 976px;
+  /* --breakpoint-lgg: 876px; */
+  --breakpoint-xl: 1000px;
+  /* --breakpoint-xl: 1200px; */
+
+  --color-darkWine: #540b0e;
+  --color-lightWine: #9e2a2b;
+  --color-chocolate: #e09f3e;
+  --color-lightChocolate: #fff3b0;
+  --color-backkground: #edede9;
+
+  --font-dmSans: "DM Sans", sans-serif;
+  --font-nationalPark: "National Park", sans-serif;
+  --font-Lacquer: "Lacquer", system-ui;
+
+  --animate-slide: slide 40s linear infinite;
+
+  @keyframes slide {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-50%);
+    }
+  }
+}
+
+.empty-content {
+  content: "";
+}
+
+.anchor-underline {
+  @apply after:bg-chocolate after:mt-0.5 after:flex after:h-[1px] after:w-0;
+}
+
+.anchor-underline:hover {
+  @apply after:bg-chocolate after:mt-0.5 after:block after:h-[1px] after:w-full;
+}
+
+#toggle-menu:checked ~ .ham {
+  top: 62px;
+}
+
+#toggle-menu:checked ~ .bar-container .bar {
+  @apply bg-chocolate transition-all;
+}
+
+#toggle-menu:checked ~ .bar-container .bar:nth-child(1) {
+  transform: rotate(-45deg) translate(-7px, 6px);
+}
+
+#toggle-menu:checked ~ .bar-container .bar:nth-child(2) {
+  opacity: 0;
+}
+
+#toggle-menu:checked ~ .bar-container .bar:nth-child(3) {
+  transform: rotate(45deg) translate(-6px, -6px);
+}
+
+.scroll-ctnr:hover .book-call-button {
+  transform: translateY(-50px);
+}
+
+.scroll-ctnr:hover .calender-scroll {
+  transform: translateX(-270%);
+}
+.scroll-ctnr:active .book-call-button {
+  transform: translateY(-50px);
+}
+
+.scroll-ctnr:active .calender-scroll {
+  transform: translateX(-270%);
+}
+
+.brd {
+  border: 1px solid red;
+}
+
+.carousel:hover {
+  animation-play-state: paused;
+}
+
+.carousel {
+  will-change: transform;
+  transform: translateZ(0);
+}
+
+.rotate-180 {
+  transform: rotate(0deg);
+}
